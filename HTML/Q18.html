@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radio Button</title>
+</head>
+<body>
+    <form action="/server">
+        <div>
+            <input type="radio" name="fruit" id="apple" value="apple"/>
+            <label for="apple">apple</label>
+            <input type="radio" name="fruit" id="mango" value="mango"/>
+            <label for="mango">mango</label>
+            <input type="radio" name="fruit" id="banana" value="banana"/>
+            <label for="banana">banana</label>
+        </div>
+        </br>
+        <div>
+            choose your subject
+            <input type="checkbox" id="math" name="subjects"/>
+            <label for="math">math</label>
+            <input type="checkbox" id="science" name="subjects"/>
+            <label for="science">science</label>
+            <input type="checkbox" id="english" name="subjects"/>
+            <label for="english">english</label>
+        </div>
+       <div>
+        choose your profession
+        <select name="profession" id="profession">
+            <option value="stu">Student</option>
+            <option value="stu">Developer</option>
+        </select>
+       </div>
+       <label for="val">select your volume level:</label>
+       <input type="range" id="vol" min="0" max="100" name="vol"/>
+       <br/>
+       <label for="feedback">please give your valueable feedback:</label>
+       <textarea id="feedback" name="feedback" placeholder="write your feedback here"></textarea>
+       <button>submit</button>
+    </form>
+</body>
+</html>
